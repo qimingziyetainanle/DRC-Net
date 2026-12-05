@@ -28,9 +28,6 @@
 │  └─ outputs_09_trainfit_eval/
 │
 ├─ 05_efficiency_V1_1/
-│  ├─ 05_09_FINAL_EFFICIENCY_FROM_FROZEN_MODELS_V1_1.py
-│  └─ outputs_09_final_frozen/
-│
-└─ 06_TII_TNNLS_Preview_Package/
-   ├─ 06_09_FINAL_MASTER_AGGREGATION_V1_4.py
-   └─ outputs_09_final_master/
+   ├─ 05_09_FINAL_EFFICIENCY_FROM_FROZEN_MODELS_V1_1.py
+   └─ outputs_09_final_frozen/
+
