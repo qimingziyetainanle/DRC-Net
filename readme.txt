@@ -34,3 +34,5 @@
 │
 └── 09_baseline_score_diagnostics_V1_0/
     └── 09_05B_baseline_score_development.py
+
+The repository provides the source code for DRC-Net, baseline comparisons, ablation studies, hyperparameter sensitivity analysis, computational efficiency evaluation, and controlled anomaly construction. The directory structure above illustrates the original experimental organization.
